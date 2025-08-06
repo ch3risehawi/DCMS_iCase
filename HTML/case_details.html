@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Case Details - CaseTracker Pro</title>
+  <link rel="stylesheet" href="../CSS/display.css" />
+</head>
+<body>
+  <header class="main-header">
+    <h1>Case Details</h1>
+    <nav>
+      <a href="police_dashboard.html">Dashboard</a>
+      <a href="case_tracking.html">All Cases</a>
+      <a href="logout.html" class="btn">Logout</a>
+    </nav>
+  </header>
+
+  <main class="display-container">
+    <section class="case-summary card">
+      <h2>State vs. Karanja</h2>
+      <p><strong>Case Number:</strong> CR-2025-056</p>
+      <p><strong>Type:</strong> Criminal</p>
+      <p><strong>Status:</strong> In Progress</p>
+      <p><strong>Assigned Judge:</strong> Hon. Mwangi</p>
+      <p><strong>Date Filed:</strong> 01/07/2025</p>
+    </section>
+
+    <section class="timeline card">
+      <h3>Activity Timeline</h3>
+      <ul class="timeline-list">
+        <li><span class="time-label">01 Jul 2025:</span> Case Registered by Police Officer</li>
+        <li><span class="time-label">05 Jul 2025:</span> Evidence Uploaded (Photos, Statements)</li>
+        <li><span class="time-label">10 Jul 2025:</span> Hearing Scheduled</li>
+        <li><span class="time-label">15 Jul 2025:</span> Judge Review Started</li>
+      </ul>
+    </section>
+
+    <section class="evidence card">
+      <h3>Evidence</h3>
+      <ul>
+        <li>Photo - Scene.jpg <button class="small-btn">View</button> <button class="small-btn">Download</button></li>
+        <li>Witness Statement.pdf <button class="small-btn">View</button> <button class="small-btn">Download</button></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <p>&copy; <span id="year"></span> CaseTracker Pro. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

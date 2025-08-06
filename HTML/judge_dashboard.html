@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Judge Dashboard</title>
+  <link rel="stylesheet" href="/CSS/dashboard.css" />
+  <link rel="stylesheet" href="../CSS/shared.css">
+</head>
+<body>
+  <div class="dashboard-container">
+    <aside class="sidebar">
+      <div class="logo-section">
+        <span class="logo-icon">&#9876;</span>
+        <h2>CaseTracker</h2>
+        <p>Legal Management</p>
+      </div>
+      <nav class="menu">
+        <ul>
+          <li><a href="#" class="active">Dashboard</a></li>
+          <li><a href="#">Cases</a></li>
+          <li><a href="#">Hearings</a></li>
+          <li><a href="#">Documents</a></li>
+          <li><a href="#">Settings</a></li>
+        </ul>
+      </nav>
+      <div class="user-section">
+        <div class="role-title">Judge</div>
+        <button class="signout-btn">Sign Out</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="dashboard-header">
+         <h1>Welcome back, Judge <span id="userEmail"></span> (<span id="userRole"></span>)</h1>
+     <!-- Optional -->
+      </div>
+
+      <section class="summary-cards">
+        <div class="card blue">
+          <h3>Total Cases</h3>
+          <p>12</p>
+        </div>
+        <div class="card yellow">
+          <h3>Pending Hearings</h3>
+          <p>5</p>
+        </div>
+        <div class="card red">
+          <h3>Appeals</h3>
+          <p>3</p>
+        </div>
+        <div class="card green">
+          <h3>Closed Cases</h3>
+          <p>4</p>
+        </div>
+      </section>
+
+      <div class="dashboard-grid">
+        <section class="recent-cases">
+          <h2>Recent Hearings</h2>
+          <ul class="cases-list">
+            <li>
+              <div>
+                <div class="case-title">State vs. Karanja - Hearing</div>
+                <div class="case-id">CR-2024-456</div>
+                <div class="tags"><span class="tag in-progress">In progress</span><span class="tag high">High</span></div>
+              </div>
+              <span class="case-date">01/08/2025</span>
+            </li>
+            <li>
+              <div>
+                <div class="case-title">Muriuki Land Dispute - Appeal</div>
+                <div class="case-id">CV-2024-789</div>
+                <div class="tags"><span class="tag open">Open</span><span class="tag urgent">Urgent</span></div>
+              </div>
+              <span class="case-date">29/07/2025</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="quick-actions">
+          <h2>Quick Actions</h2>
+          <div class="actions-grid">
+            <button class="action-btn">New Ruling</button>
+            <button class="action-btn">Assign Hearing</button>
+            <button class="action-btn">View Case Files</button>
+            <button class="action-btn">Generate Reports</button>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

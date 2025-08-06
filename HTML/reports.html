@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reports - CaseTracker Pro</title>
+  <link rel="stylesheet" href="../CSS/display.css" />
+</head>
+<body>
+  <header class="main-header">
+    <h1>Reports</h1>
+    <nav>
+      <a href="admin_dashboard.html">Dashboard</a>
+      <a href="case_tracking.html">Case Tracking</a>
+      <a href="logout.html" class="btn">Logout</a>
+    </nav>
+  </header>
+
+  <main class="display-container">
+    <section class="report-filters card">
+      <h3>Generate Report</h3>
+      <div class="filter-row">
+        <select>
+          <option value="">Select Report Type</option>
+          <option value="summary">Summary of Open Cases</option>
+          <option value="delays">Cases with Delays</option>
+          <option value="activity">User Activity Logs</option>
+        </select>
+        <input type="date" />
+        <input type="date" />
+        <button class="btn-primary small">Generate</button>
+      </div>
+    </section>
+
+    <section class="report-list card">
+      <h3>Recent Reports</h3>
+      <ul>
+        <li>
+          <span>Open Cases Summary - 20 Jul 2025</span>
+          <button class="small-btn">Download</button>
+        </li>
+        <li>
+          <span>Delayed Cases - 18 Jul 2025</span>
+          <button class="small-btn">Download</button>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <p>&copy; <span id="year"></span> CaseTracker Pro. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Management System - Login</title>
+    <link rel="stylesheet" href="../CSS/login.css">
+    </head>
+<body>
+    <div class="login-container">
+        <div class="login-card">
+            <div class="logo">
+                <img src="../ASSETS/shieldicon.png" alt="Shield Icon">
+            </div>
+            <h1 class="system-title">Digital Case Management System</h1>
+            <p class="system-subtitle">Secure access for legal professionals</p>
+
+            <form class="login-form">
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <div class="input-with-icon">
+                        <input type="email" id="email" placeholder="Enter your email">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <div class="input-with-icon">
+                        <input type="password" id="password" placeholder="Enter your password">
+                    </div>
+                </div>
+
+                <button type="submit" class="sign-in-button">Sign In</button>
+            </form>
+
+            <p class="forgot-password"><a href="#">Forgot Password?</a></p>
+            <div id="login-message" style="margin-top:16px;color:#d32f2f;font-weight:bold;"></div>
+    </div>
+</body>
+    <script src="../JS/login.js"></script>
+</html>

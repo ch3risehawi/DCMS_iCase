@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Court Clerk Dashboard</title>
+  <link rel="stylesheet" href="../CSS/dashboard.css" />
+  <link rel="stylesheet" href="../CSS/shared.css">
+</head>
+<body>
+  <div class="dashboard-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo-section">
+        <span class="logo-icon">&#128221;</span>
+        <h2>CaseTracker</h2>
+        <p>Legal Management</p>
+      </div>
+      <nav class="menu">
+        <ul>
+          <li><a href="#" class="active">Dashboard</a></li>
+          <li><a href="#">Filed Cases</a></li>
+          <li><a href="#">Assigned Files</a></li>
+          <li><a href="#">Settings</a></li>
+        </ul>
+      </nav>
+      <div class="user-section">
+        <div class="role-title">Court Clerk</div>
+        <button class="signout-btn">Sign Out</button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <div class="dashboard-header">
+         <h1>Welcome back, Clerk <span id="userEmail"></span> (<span id="userRole"></span>)</h1>
+     <!-- Optional -->
+      <p>Role: <span id="userRole"></span></p>
+      </div>
+
+      <section class="summary-cards">
+        <div class="card blue">
+          <h3>Filed Cases</h3>
+          <p>25</p>
+        </div>
+        <div class="card yellow">
+          <h3>Assigned Today</h3>
+          <p>10</p>
+        </div>
+        <div class="card red">
+          <h3>Pending Assignments</h3>
+          <p>4</p>
+        </div>
+        <div class="card green">
+          <h3>Transferred Cases</h3>
+          <p>6</p>
+        </div>
+      </section>
+
+      <!-- Grid: Recent Assignments + Quick Actions -->
+      <div class="dashboard-grid">
+        <!-- Recent Filed Cases Section -->
+        <section class="recent-cases">
+          <h2>Recently Filed Cases</h2>
+          <ul class="cases-list">
+            <li>
+              <div>
+                <div class="case-title">Wanjiru vs. County Gov - Land Dispute</div>
+                <div class="case-id">CIV-2025-023</div>
+                <div class="tags">
+                  <span class="tag open">Filed</span>
+                  <span class="tag high">High</span>
+                </div>
+              </div>
+              <span class="case-date">02/08/2025</span>
+            </li>
+            <li>
+              <div>
+                <div class="case-title">Obuya vs. KPLC - Damage Claim</div>
+                <div class="case-id">CIV-2025-028</div>
+                <div class="tags">
+                  <span class="tag in-progress">Pending</span>
+                </div>
+              </div>
+              <span class="case-date">01/08/2025</span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Quick Actions Section -->
+        <section class="quick-actions">
+          <h2>Quick Actions</h2>
+          <div class="actions-grid">
+            <button class="action-btn">File New Case</button>
+            <button class="action-btn">Assign Case</button>
+            <button class="action-btn">Update Court Calendar</button>
+            <button class="action-btn">Forward to Judge</button>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="../JS/dashboard.js"></script>
+</body>
+</html>

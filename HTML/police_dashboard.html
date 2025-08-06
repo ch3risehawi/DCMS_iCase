@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Police Officer Dashboard</title>
+  <link rel="stylesheet" href="../CSS/dashboard.css" />
+  <link rel="stylesheet" href="../CSS/shared.css">
+</head>
+<body>
+  <div class="dashboard-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo-section">
+        <div class="logo-icon">⚖️</div>
+        <h2>CaseTracker</h2>
+        <p>Legal Management</p>
+      </div>
+      <nav class="menu">
+        <ul>
+          <li><a href="#" class="active">Dashboard</a></li>
+          <li><a href="#">Cases</a></li>
+          <li><a href="#">Documents</a></li>
+          <li><a href="#">User Management</a></li>
+          <li><a href="#">Settings</a></li>
+        </ul>
+      </nav>
+      <div class="user-section">
+        <p class="role-title">Police Officer</p>
+        <button class="signout-btn">Sign Out</button>
+      </div>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main-content">
+      <header class="dashboard-header">
+        <h1>Welcome back, Officer <span id="userEmail"></span> (<span id="userRole"></span>)</h1>
+     <!-- Optional -->
+      <p>Role: <span id="userRole"></span></p>
+      </header>
+
+      <section class="summary-cards">
+        <div class="card blue">
+          <h3>Total Cases</h3>
+          <p>3</p>
+        </div>
+        <div class="card yellow">
+          <h3>In Progress</h3>
+          <p>1</p>
+        </div>
+        <div class="card red">
+          <h3>Urgent Cases</h3>
+          <p>1</p>
+        </div>
+        <div class="card green">
+          <h3>Completed</h3>
+          <p>0</p>
+        </div>
+      </section>
+
+      <div class="dashboard-grid">
+        <!-- Recent Cases -->
+        <section class="recent-cases">
+          <h2>Recent Cases</h2>
+          <ul class="cases-list">
+            <li>
+              <div class="case-info">
+                <p class="case-title">State vs. Johnson - Armed Robbery</p>
+                <p class="case-id">CV-2024-001</p>
+                <div class="tags">
+                  <span class="tag in-progress">in progress</span>
+                  <span class="tag high">high</span>
+                </div>
+              </div>
+              <span class="case-date">20/01/2024</span>
+            </li>
+            <li>
+              <div class="case-info">
+                <p class="case-title">Martinez Drug Trafficking Investigation</p>
+                <p class="case-id">CV-2024-003</p>
+                <div class="tags">
+                  <span class="tag open">open</span>
+                  <span class="tag urgent">urgent</span>
+                </div>
+              </div>
+              <span class="case-date">20/01/2024</span>
+            </li>
+            <li>
+              <div class="case-info">
+                <p class="case-title">Thompson vs. City – Civil Rights Violation</p>
+                <p class="case-id">CV-2024-002</p>
+                <div class="tags">
+                  <span class="tag under-review">under review</span>
+                  <span class="tag medium">medium</span>
+                </div>
+              </div>
+              <span class="case-date">18/01/2024</span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Quick Actions -->
+        <section class="quick-actions">
+          <h2>Quick Actions</h2>
+          <div class="actions-grid">
+            <button class="action-btn">New Case</button>
+            <button class="action-btn">Upload Document</button>
+            <button class="action-btn">Schedule Hearing</button>
+            <button class="action-btn">View Reports</button>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,48 @@
+
+<!-- features.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Features - CaseTracker Pro</title>
+  <link rel="stylesheet" href="../CSS/features.css" />
+</head>
+<body>
+  <header class="main-header">
+      <h1>CaseTracker </h1>
+      <nav>
+        <a href="homepage.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="btn btn-primary">Sign In</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="mt-2">
+      <h2>Core Features</h2>
+      <div class="features-grid">
+        <div class="card">
+          <h3>Role-Based Dashboards</h3>
+          <p>Customized access and tools for each user role.</p>
+        </div>
+        <div class="card">
+          <h3>Secure File Upload</h3>
+          <p>Upload case documents and evidence with encryption and access control.</p>
+        </div>
+        <div class="card">
+          <h3>Case Tracking</h3>
+          <p>Monitor case status, history, and upcoming hearing schedules.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer mt-2">
+    <p>&copy; <span id="year"></span> CaseTracker Pro. All rights reserved.</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

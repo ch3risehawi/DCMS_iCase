@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>System Administrator Dashboard</title>
+  <link rel="stylesheet" href="/CSS/dashboard.css" />
+</head>
+<body>
+  <div class="dashboard-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo-section">
+        <span class="logo-icon">&#9881;</span>
+        <h2>CaseTracker</h2>
+        <p>Legal Management</p>
+      </div>
+      <nav class="menu">
+        <ul>
+          <li><a href="#" class="active">Dashboard</a></li>
+          <li><a href="#">User Accounts</a></li>
+          <li><a href="#">System Logs</a></li>
+          <li><a href="#">Settings</a></li>
+        </ul>
+      </nav>
+      <div class="user-section">
+        <div class="role-title">System Administrator</div>
+        <button class="signout-btn">Sign Out</button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <div class="dashboard-header">
+         <h1>Welcome back, Admin <span id="userEmail"></span> (<span id="userRole"></span>)</h1>
+     <!-- Optional -->
+      <p>Role: <span id="userRole"></span></p>
+      </div>
+
+      <section class="summary-cards">
+        <div class="card blue">
+          <h3>Total Users</h3>
+          <p>5</p>
+        </div>
+        <div class="card yellow">
+          <h3>Active Sessions</h3>
+          <p>12</p>
+        </div>
+        <div class="card red">
+          <h3>System Alerts</h3>
+          <p>3</p>
+        </div>
+        <div class="card green">
+          <h3>Uptime</h3>
+          <p>99%</p>
+        </div>
+      </section>
+
+      <!-- Grid: System Logs & Actions -->
+      <div class="dashboard-grid">
+        <!-- Logs/Events Section -->
+        <section class="recent-cases">
+          <div class="section-header">
+            <h3>Recent System Logs</h3>
+          </div>
+          <ul class="case-list">
+            <li class="case-item">
+              <div class="case-details">
+                <p

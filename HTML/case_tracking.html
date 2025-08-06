@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Case Tracking - CaseTracker Pro</title>
+  <link rel="stylesheet" href="../CSS/display.css" />
+</head>
+<body>
+  <header class="main-header">
+    <h1>Case Tracking</h1>
+    <nav>
+      <a href="police_dashboard.html">Dashboard</a>
+      <a href="case_details.html">Case Details</a>
+      <a href="homepage.html" class="btn">Logout</a>
+    </nav>
+  </header>
+
+  <main class="display-container">
+    <section class="filters card">
+      <h3>Filter Cases</h3>
+      <div class="filter-row">
+        <input type="text" placeholder="Search by case number or title">
+        <select>
+          <option>All Types</option>
+          <option>Criminal</option>
+          <option>Civil</option>
+        </select>
+        <select>
+          <option>Status: All</option>
+          <option>In Progress</option>
+          <option>Closed</option>
+          <option>Pending</option>
+        </select>
+        <button class="btn-primary small">Apply</button>
+      </div>
+    </section>
+
+    <section class="case-table card">
+      <h3>Active Cases</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Case #</th>
+            <th>Title</th>
+            <th>Type</th>
+            <th>Status</th>
+            <th>Assigned To</th>
+            <th>Last Updated</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>CR-2025-056</td>
+            <td>State vs. Karanja</td>
+            <td>Criminal</td>
+            <td><span class="status in-progress">In Progress</span></td>
+            <td>Hon. Mwangi</td>
+            <td>15 Jul 2025</td>
+            <td><a href="case_details.html" class="link-btn">View</a></td>
+          </tr>
+          <tr>
+            <td>CIV-2025-023</td>
+            <td>Wanjiru vs. County Gov</td>
+            <td>Civil</td>
+            <td><span class="status pending">Pending</span></td>
+            <td>Clerk</td>
+            <td>10 Jul 2025</td>
+            <td><a href="case_details.html" class="link-btn">View</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <p>&copy; <span id="year"></span> CaseTracker Pro. All rights reserved.</p>
+  </footer>
+ <script src="js/case_tracking.js"></script>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

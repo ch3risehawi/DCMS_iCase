@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Audit Logs - CaseTracker Pro</title>
+  <link rel="stylesheet" href="../CSS/display.css" />
+</head>
+<body>
+  <header class="main-header">
+    <h1>Audit Logs</h1>
+    <nav>
+      <a href="admin_dashboard.html">Dashboard</a>
+      <a href="reports.html">Reports</a>
+      <a href="logout.html" class="btn">Logout</a>
+    </nav>
+  </header>
+
+  <main class="display-container">
+    <section class="filters card">
+      <h3>Filter Logs</h3>
+      <div class="filter-row">
+        <input type="text" placeholder="Search by user or action">
+        <input type="date">
+        <input type="date">
+        <select>
+          <option value="">All Roles</option>
+          <option>Admin</option>
+          <option>Judge</option>
+          <option>Clerk</option>
+          <option>Police</option>
+        </select>
+        <button class="btn-primary small">Apply</button>
+      </div>
+    </section>
+
+    <section class="case-table card">
+      <h3>System Activity Log</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>User</th>
+            <th>Role</th>
+            <th>Action</th>
+            <th>Details</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2025-08-04</td>
+            <td>admin@court.gov</td>
+            <td>Admin</td>
+            <td>Login</td>
+            <td>Logged in to dashboard</td>
+          </tr>
+          <tr>
+            <td>2025-08-04</td>
+            <td>judge@court.gov</td>
+            <td>Judge</td>
+            <td>View Case</td>
+            <td>Viewed case CR-2025-056</td>
+          </tr>
+          <tr>
+            <td>2025-08-03</td>
+            <td>police@court.gov</td>
+            <td>Police</td>
+            <td>Upload</td>
+            <td>Uploaded evidence to case CR-2025-056</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <p>&copy; <span id="year"></span> CaseTracker Pro. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

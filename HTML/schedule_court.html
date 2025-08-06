@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule Court Hearing - CaseTracker Pro</title>
+  <link rel="stylesheet" href="../CSS/form.css">
+</head>
+<body>
+  <header class="main-header">
+    <h1>Schedule Court Hearing</h1>
+    <nav>
+      <a href="homepage.html">Home</a>
+      <a href="clerk_dashboard.html">Dashboard</a>
+      <a href="logout.html" class="btn">Logout</a>
+    </nav>
+  </header>
+
+  <main class="form-container">
+    <form id="scheduleCourtForm">
+      <label for="caseNumber">Case Number</label>
+      <input type="text" id="caseNumber" name="caseNumber" required>
+
+      <label for="hearingType">Hearing Type</label>
+      <select id="hearingType" name="hearingType">
+        <option value="Pre-Trial">Pre-Trial</option>
+        <option value="Trial">Trial</option>
+        <option value="Sentencing">Sentencing</option>
+        <option value="Appeal">Appeal</option>
+      </select>
+
+      <label for="hearingDate">Hearing Date</label>
+      <input type="date" id="hearingDate" name="hearingDate" required>
+
+      <label for="hearingTime">Hearing Time</label>
+      <input type="time" id="hearingTime" name="hearingTime" required>
+
+      <label for="courtLocation">Court Location</label>
+      <input type="text" id="courtLocation" name="courtLocation" required>
+
+      <label for="assignedJudge">Assigned Judge</label>
+      <input type="text" id="assignedJudge" name="assignedJudge">
+
+      <button type="submit" class="btn-submit">Schedule Hearing</button>
+    </form>
+  </main>
+
+  <footer class="main-footer">
+    <p>&copy; <span id="year"></span> CaseTracker Pro. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

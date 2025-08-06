@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upload Evidence - CaseTracker Pro</title>
+  <link rel="stylesheet" href="../CSS/form.css">
+</head>
+<body>
+  <header class="main-header">
+    <h1>Upload Evidence</h1>
+    <nav>
+      <a href="homepage.html">Home</a>
+      <a href="police_dashboard.html">Dashboard</a>
+      <a href="logout.html" class="btn">Logout</a>
+    </nav>
+  </header>
+
+  <main class="form-container">
+    <form id="uploadEvidenceForm">
+      <label for="caseId">Case Number</label>
+      <input type="text" id="caseId" name="caseId" required>
+
+      <label for="evidenceType">Evidence Type</label>
+      <select id="evidenceType" name="evidenceType">
+        <option value="Document">Document</option>
+        <option value="Image">Image</option>
+        <option value="Video">Video</option>
+        <option value="Audio">Audio</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label for="evidenceFile">Upload File</label>
+      <input type="file" id="evidenceFile" name="evidenceFile" accept=".pdf,.jpg,.png,.mp4,.mp3,.doc,.docx" required>
+
+      <label for="notes">Additional Notes</label>
+      <textarea id="notes" name="notes" rows="4"></textarea>
+
+      <button type="submit" class="btn-submit">Submit Evidence</button>
+    </form>
+  </main>
+
+  <footer class="main-footer">
+    <p>&copy; <span id="year"></span> CaseTracker Pro. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

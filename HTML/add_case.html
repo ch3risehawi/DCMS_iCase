@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add New Case - CaseTracker Pro</title>
+  <link rel="stylesheet" href="../CSS/form.css">
+</head>
+<body>
+  <header class="main-header">
+    <h1>Add New Case</h1>
+    <nav>
+      <a href="homepage.html">Home</a>
+      <a href="police_dashboard.html">Dashboard</a>
+      <a href="logout.html" class="btn">Logout</a>
+    </nav>
+  </header>
+
+  <main class="form-container">
+    <form id="addCaseForm">
+      <label for="caseTitle">Case Title</label>
+      <input type="text" id="caseTitle" name="caseTitle" required>
+
+      <label for="caseNumber">Case Number</label>
+      <input type="text" id="caseNumber" name="caseNumber" required>
+
+      <label for="fileDate">Date Filed</label>
+      <input type="date" id="fileDate" name="fileDate" required>
+
+      <label for="assignedJudge">Assigned Judge</label>
+      <input type="text" id="assignedJudge" name="assignedJudge">
+
+      <label for="caseType">Case Type</label>
+      <select id="caseType" name="caseType">
+        <option value="Criminal">Criminal</option>
+        <option value="Civil">Civil</option>
+        <option value="Family">Family</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label for="description">Case Description</label>
+      <textarea id="description" name="description" rows="5" required></textarea>
+
+      <button type="submit" class="btn-submit">Submit Case</button>
+    </form>
+  </main>
+
+  <footer class="main-footer">
+    <p>&copy; <span id="year"></span> CaseTracker Pro. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
